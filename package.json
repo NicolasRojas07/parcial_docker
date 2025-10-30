@@ -1,0 +1,20 @@
+{
+  "name": "parcial_docker",
+  "version": "1.0.0",
+  "description": "API REST de Transporte",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "echo \"No hay tests definidos\" && exit 0"
+  },
+  "keywords": ["express", "sqlite", "docker", "transporte"],
+  "author": "Nicolas Rojas",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

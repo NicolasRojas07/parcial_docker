@@ -1,0 +1,13 @@
+{
+  "title": "Transporte",
+  "type": "object",
+  "properties": {
+    "id": { "type": "integer" },
+    "tipo": { "type": "string" },
+    "capacidad": { "type": "integer" },
+    "velocidad": { "type": "number" },
+    "combustible": { "type": "string" },
+    "costo_km": { "type": "number" }
+  },
+  "required": ["tipo", "capacidad", "velocidad", "costo_km"]
+}
